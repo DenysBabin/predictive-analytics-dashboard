@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+churn-app/node_modules/
+churn-app/dist/
