@@ -130,7 +130,7 @@ const MODALS = {
           <p className="font-semibold text-slate-700 mb-2">Tech Stack</p>
           <div className="space-y-2">
             {[
-              ['⚛️  React 18',       'UI framework — component-based architecture'],
+              ['⚛️  React 19',       'UI framework — component-based architecture'],
               ['⚡  Vite',           'Build tool — instant HMR, fast production builds'],
               ['🎨  Tailwind CSS v3', 'Utility-first styling — no custom CSS needed'],
               ['🔢  Vanilla JS',     'No ML library — model logic runs entirely in the browser'],
