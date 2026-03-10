@@ -8,7 +8,7 @@
 
 A client-side web application that predicts customer churn in the telecom industry using a Decision Tree model trained in BigML. The model logic runs entirely in the browser — no backend, no API calls, instant predictions.
 
-**Live demo:** `https://your-domain.com` ← replace with your deployment URL
+**Live demo:** https://denbabinis.website/predictive-analytics-dashboard/
 
 ---
 
